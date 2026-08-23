@@ -1,0 +1,20 @@
+{
+  "slides": [
+    {
+      "src": "/img/carousel/01-setup.jpg",
+      "alt": "Couch streaming setup in teal light"
+    },
+    {
+      "src": "/img/carousel/02-orb.jpg",
+      "alt": "Bioluminescent particle orb"
+    },
+    {
+      "src": "/img/carousel/03-cat.jpg",
+      "alt": "Sphynx cat sleeping on a dark couch"
+    },
+    {
+      "src": "/img/carousel/04-desk.jpg",
+      "alt": "Night desk with teal monitor glow"
+    }
+  ]
+}

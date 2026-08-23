@@ -1,0 +1,43 @@
+{
+  "posts": [
+    {
+      "id": "site-up",
+      "date": "2026-08-24",
+      "tag": "site",
+      "title": "nmlss.io is live — dummy version",
+      "body": "A first pass of the site. Dark teal, a header carousel, the last three YouTube uploads, and this JSON-powered feed. Content will get less dummy as I actually have things to say.",
+      "link": "https://nmlss.io/"
+    },
+    {
+      "id": "hermes",
+      "date": "2026-07-15",
+      "tag": "youtube",
+      "title": "Hermes AI Agent — a newbie walkthrough",
+      "body": "I published a slow, beginner-friendly guide to Hermes: install, a Notion expense-tracker skill, and the parts that confused me the first time. If you already live in agent-land this will be boring on purpose.",
+      "link": "https://www.youtube.com/watch?v=hbq4_X1iTQI"
+    },
+    {
+      "id": "postiz-telegram",
+      "date": "2026-06-10",
+      "tag": "youtube",
+      "title": "Connecting a Telegram channel to Postiz",
+      "body": "Step-by-step from a blank Telegram chat to a scheduled post through Postiz. Includes the restart that saved me after the first publish attempt failed.",
+      "link": "https://www.youtube.com/watch?v=rHX9vomMD-0"
+    },
+    {
+      "id": "community",
+      "date": "2026-05-21",
+      "tag": "community",
+      "title": "Come hang out if you want",
+      "body": "Telegram is where I actually reply. Discord exists too. No funnels, no course. Just a beginner leaving the lights on.",
+      "link": "https://t.me/ddidc_club"
+    },
+    {
+      "id": "lvl-1",
+      "date": "2026-04-07",
+      "tag": "note",
+      "title": "Operating as a beginner, publicly",
+      "body": "Couch streams, games, awkward jokes, bald cats. I would rather document the messy first pass than wait until I look like I know what I am doing."
+    }
+  ]
+}

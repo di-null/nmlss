@@ -1,6 +1,13 @@
 {
   "posts": [
     {
+      "id": "test-feed",
+      "date": "2026-08-24",
+      "tag": "test",
+      "title": "This is a test bla bla bla",
+      "body": "Dummy feed check. If you can read this on nmlss.io, the JSON newsfeed is loading."
+    },
+    {
       "id": "site-up",
       "date": "2026-08-24",
       "tag": "site",

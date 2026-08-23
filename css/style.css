@@ -204,8 +204,8 @@ p:last-child {
   display: none;
   width: 40px;
   height: 40px;
-  border: 0;
-  background: var(--color-liquid-kelp);
+  border: 1px solid rgba(237, 255, 254, 0.18);
+  background: rgba(3, 81, 75, 0.85);
   border-radius: var(--radius-btn);
   cursor: pointer;
   padding: 0;
@@ -214,7 +214,7 @@ p:last-child {
 .nav-toggle span {
   display: block;
   width: 16px;
-  height: 1px;
+  height: 1.5px;
   background: var(--color-platinum);
   margin: 5px auto;
 }
@@ -251,6 +251,7 @@ p:last-child {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  color: transparent;
 }
 
 .carousel-veil {
@@ -686,6 +687,12 @@ p:last-child {
 
   .hero-actions {
     justify-content: flex-start;
+    width: 100%;
+  }
+
+  .hero-actions .btn {
+    flex: 1 1 auto;
+    justify-content: center;
   }
 
   .footer-cols,

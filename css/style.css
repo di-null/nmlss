@@ -686,12 +686,13 @@ p:last-child {
   }
 
   .hero-actions {
-    justify-content: flex-start;
+    flex-direction: column;
+    align-items: stretch;
     width: 100%;
   }
 
   .hero-actions .btn {
-    flex: 1 1 auto;
+    width: 100%;
     justify-content: center;
   }
 
